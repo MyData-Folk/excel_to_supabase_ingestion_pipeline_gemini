@@ -1,0 +1,82 @@
+{
+  "export_headers": [
+    "Etat",
+    "Référence",
+    "Date d'achat",
+    "Dernière modification",
+    "Date d'annulation",
+    "Hôtel",
+    "Hôtel (ID)",
+    "Titre",
+    "Prénom",
+    "Nom",
+    "E-Mail",
+    "Date d'arrivée",
+    "Date de départ",
+    "Nuits",
+    "Chambres",
+    "Adultes",
+    "Enfants",
+    "Bébés",
+    "Type de chambre",
+    "Tarif",
+    "Détail du panier",
+    "Tarifs multiples",
+    "Demande de réservation",
+    "Code promo",
+    "Visibilité du code promo",
+    "Montant total",
+    "Montant du panier",
+    "Garantie",
+    "Monnaie",
+    "Mode de paiement",
+    "Plateforme",
+    "Assurance annulation",
+    "Etat du paiement",
+    "Produit",
+    "Type d’origine",
+    "Origine",
+    "Partenaire de distribution",
+    "Partenaire de distribution (ID)",
+    "Référence partenaire",
+    "Evaluation client",
+    "Langue",
+    "Pays",
+    "Code postal client",
+    "Téléphone",
+    "Moteur de réservation",
+    "Referrer",
+    "Origin",
+    "Commentaire client (BE seulement)",
+    "Compte société",
+    "Utilisateur compte société",
+    "Société",
+    "Opt-in hôtel accepté",
+    "Opt-in partenaires accepté",
+    "Motif de l'annulation",
+    "Facturation de l'annulation",
+    "Montant restant"
+  ],
+  "planning_sheets": [
+    "Planning"
+  ],
+  "planning_status": "success",
+  "lowest_headers": [
+    {
+      "col": 9,
+      "val": "null"
+    },
+    {
+      "col": 10,
+      "val": "null"
+    },
+    {
+      "col": 11,
+      "val": "null"
+    },
+    {
+      "col": 12,
+      "val": "null"
+    }
+  ]
+}

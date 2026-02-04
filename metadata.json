@@ -1,0 +1,5 @@
+{
+  "name": "Revenue Management Data Pipeline",
+  "description": "A production-grade ETL dashboard for normalizing hotel Excel reports into Supabase with zero-error policy and robust numeric/date cleaning.",
+  "requestFramePermissions": []
+}

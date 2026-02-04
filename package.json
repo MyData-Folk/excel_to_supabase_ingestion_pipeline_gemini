@@ -1,0 +1,40 @@
+{
+  "name": "revenue-management-data-pipeline",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "tsx src/server/server.ts",
+    "ingest": "tsx src/cli/ingest.ts",
+    "dev:all": "concurrently \"npm run dev\" \"npm run server\"",
+    "build:server": "tsc --project tsconfig.server.json"
+  },
+  "dependencies": {
+    "lucide-react": "^0.563.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "@supabase/supabase-js": "^2.48.1",
+    "date-fns": "^4.1.0",
+    "exceljs": "^4.4.0",
+    "express": "^4.18.0",
+    "better-sqlite3": "^9.0.0",
+    "multer": "^1.4.5-lts.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0",
+    "@types/express": "^4.17.21",
+    "@types/better-sqlite3": "^7.6.8",
+    "@types/multer": "^1.4.11",
+    "@types/cors": "^2.8.17",
+    "tsx": "^4.7.0",
+    "concurrently": "^8.2.2"
+  }
+}
